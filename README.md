@@ -1,5 +1,10 @@
 # PS3 Eye webcam on Macs (Apple Silicon and Intel)
 
+> **About this fork.** Maintained by **Kahraman MELEK**. It adds tested Intel Mac support notes and a login LaunchAgent.
+> All of the driver work belongs to the original authors: [fothot2/ps3eye-mac-webcam](https://github.com/fothot2/ps3eye-mac-webcam), [Madalin Tatarciuc](https://github.com/madalintat), James Reynolds, the Linux `ov534` driver authors and Eugene Zatepyakin's PS3EYEDriver (see [Credits](#credits)). Please star and support the original project too.
+>
+> **Bu fork hakkında.** Kahraman MELEK tarafından Intel Mac Pro (macOS 15.0) üzerinde test edilip günlük olarak kullanılmaktadır. Sürücünün asıl emeği yukarıda adı geçen geliştiricilere aittir.
+
 Use a Sony **PlayStation 3 Eye** camera as a webcam in FaceTime, Zoom, Teams, Chrome and any other macOS app. No kernel extension, no SIP changes and no paid Apple Developer account.
 
 - 640×480 at up to 75 fps, or 320×240 at up to 187 fps
@@ -24,7 +29,7 @@ Tested on:
 ```bash
 brew install libusb
 brew install --cask obs
-git clone https://github.com/fothot2/ps3eye-mac-webcam.git
+git clone https://github.com/kahraman-melek-mimar/ps3eye-mac-webcam.git
 cd ps3eye-mac-webcam
 make && make test
 ```
